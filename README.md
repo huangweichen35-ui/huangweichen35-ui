@@ -1,16 +1,16 @@
-## Hi there 👋
+# 你好，我是黄伟宸 👋
 
-<!--
-**huangweichen35-ui/huangweichen35-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+上海建桥学院微电子专业大一新生，B26-4 班班长。
 
-Here are some ideas to get you started:
+## 正在折腾的事
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎬 AI 短剧：用 AI 做选题、剧本、分镜到成片的全流程
+- 🤖 AI 智能体：把日常事务、班级工作交给智能体分担
+- 🔌 微电子：刚入门，芯片和电路的世界比想象中大
+- ⚔️ 海贼王：索隆本命，奶凶 Q 版最可爱
+
+## 技能树（点亮中）
+
+`AI 工具` `短视频生成` `PPT / Word` `班级管理` `GitHub 新手村`
+
+> 目标：大一先把工具玩明白，大二开始做自己的项目。
